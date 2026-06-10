@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "author": "Dewa Permana",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 87, "left": -0.6, "attrs": {} },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": -24.8,
+      "left": 97.1,
+      "attrs": { "common": "cathode" }
+    }
+  ],
+  "connections": [
+    [ "rgb1:COM", "uno:GND.1", "black", [ "v0" ] ],
+    [ "rgb1:R", "uno:13", "red", [ "v19.2", "h19.2" ] ],
+    [ "rgb1:G", "uno:12", "limegreen", [ "v19.2", "h10.9" ] ],
+    [ "rgb1:B", "uno:11", "blue", [ "v19.2", "h11.2" ] ]
+  ],
+  "dependencies": {}
+}
