@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "author": "Dewa Permana",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "ultrasonic1",
+      "top": -113.7,
+      "left": 235.9,
+      "attrs": { "distance": "344" }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -176,
+      "left": -128.8,
+      "attrs": { "pins": "i2c" }
+    }
+  ],
+  "connections": [
+    [ "ultrasonic1:GND", "uno:GND.3", "black", [ "v9.6", "h37.2", "v220.8", "h-105.6" ] ],
+    [ "ultrasonic1:VCC", "uno:5V", "red", [ "v9.6", "h57.6", "v220.8", "h-115.2" ] ],
+    [ "ultrasonic1:TRIG", "uno:9", "cyan", [ "v0", "h-67.6" ] ],
+    [ "ultrasonic1:ECHO", "uno:8", "violet", [ "v9.6", "h-68" ] ],
+    [ "lcd1:GND", "uno:GND.1", "black", [ "h-28.8", "v134.4", "h268.8" ] ],
+    [ "lcd1:VCC", "uno:5V", "red", [ "h-19.2", "v345.7", "h307.2" ] ],
+    [ "lcd1:SDA", "uno:A4.2", "blue", [ "h-9.6", "v105.8", "h230.4" ] ],
+    [ "lcd1:SCL", "uno:A5.2", "yellow", [ "h-38.4", "v86.7", "h249.6" ] ]
+  ],
+  "dependencies": {}
+}
